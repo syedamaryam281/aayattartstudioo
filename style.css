@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Cambria, Georgia, serif;
+    background: #fffdfd;
+    color: #4a3b3e;
+    line-height: 1.7;
+}
+
+.header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    border-bottom: 1px solid #f3e5e8;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: #a66f7c;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #59494d;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #b77d8b;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 75px 9%;
+    background: #fbf2f4;
+}
+
+.hero-content {
+    max-width: 510px;
+}
+
+.small-title {
+    color: #b17b88;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', Cambria, serif;
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: 52px;
+    color: #684b53;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.small-title) {
+    font-size: 17px;
+    margin-bottom: 28px;
+    color: #716166;
+}
+
+.hero-image {
+    width: 48%;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.main-btn, .follow-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 12px 25px;
+    margin: 8px 8px 0 0;
+    border-radius: 3px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.main-btn {
+    background: #b77d8b;
+    color: white;
+}
+
+.main-btn:hover {
+    background: #94616e;
+}
+
+.follow-btn {
+    border: 1px solid #b77d8b;
+    color: #986775;
+}
+
+.follow-btn:hover {
+    background: #fbf0f2;
+}
+
+.intro, .contact {
+    text-align: center;
+    padding: 75px 12%;
+}
+
+h2 {
+    font-size: 36px;
+    color: #684b53;
+    margin-bottom: 18px;
+}
+
+.intro > p:last-child,
+.contact > p:not(.small-title) {
+    max-width: 720px;
+    margin: auto;
+    color: #77676b;
+    font-size: 17px;
+}
+
+.collection {
+    padding: 70px 8%;
+    text-align: center;
+    background: #fcf6f7;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 38px;
+}
+
+.art-card {
+    background: white;
+    padding: 12px 12px 25px;
+    border: 1px solid #f0e3e6;
+    text-align: left;
+}
+
+.art-card img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+}
+
+.art-card h3 {
+    color: #805d66;
+    font-size: 21px;
+    margin: 15px 8px 4px;
+}
+
+.art-card p {
+    color: #84757a;
+    margin: 0 8px;
+    font-size: 15px;
+}
+
+.special {
+    padding: 85px 12%;
+    text-align: center;
+    background: #f8edef;
+}
+
+.special > div {
+    max-width: 700px;
+    margin: auto;
+}
+
+.special p:not(.small-title) {
+    color: #77676b;
+    margin-bottom: 20px;
+}
+
+.contact {
+    background: white;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    background: #f8edef;
+    color: #80636b;
+}
+
+footer h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-bottom: 7px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+@media (max-width: 750px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 45px 7%;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        height: 320px;
+    }
+
+    h1 {
+        font-size: 39px;
+    }
+
+    h2 {
+        font-size: 29px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .art-card img {
+        height: 300px;
+    }
+}.logo img {
+    height: 85px;
+    width: 85px;
+    object-fit: contain;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+    color: #4a3b3e;
+}
